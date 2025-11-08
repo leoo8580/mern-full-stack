@@ -1,0 +1,226 @@
+:root {
+  --primary-color: #0066cc;
+  --secondary-color: #004d99;
+  --accent-color: #ff4d4d;
+  --text-light: #ffffff;
+  --text-dark: #1a1a1a;
+  --background-light: #f8f9fa;
+  --card-bg: #ffffff;
+}
+
+body {
+  background-color: var(--background-light);
+  color: var(--text-dark);
+}
+
+.navbar {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(0, 0, 0, 0.5) !important;
+}
+
+label {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.table td {
+  color: var(--text-light);
+  vertical-align: middle;
+}
+
+.member-card .card-title {
+  color: var(--text-light);
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.member-card .card-text {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.bg-custom-dark {
+  background-color: var(--card-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 26, 26, 0.2);
+}
+
+.bg-custom-primary {
+  background: linear-gradient(to right, var(--primary-color), var(--accent-color));
+}
+
+.bg-custom-accent {
+  background-color: var(--accent-color);
+}
+
+.text-custom-light {
+  color: var(--text-light);
+  text-shadow: 0 0 10px rgba(255, 26, 26, 0.3);
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid rgba(255, 26, 26, 0.2);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.form-control {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--accent-color);
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.form-control:focus {
+  background-color: #ffffff;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.2rem rgba(255, 26, 26, 0.25);
+}
+
+.form-label {
+  color: var(--text-light);
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-shadow: 0 0 10px rgba(255, 26, 26, 0.3);
+}
+
+.btn-custom-primary {
+  background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+  color: var(--text-light);
+  border: none;
+  font-weight: 600;
+  padding: 0.5rem 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 26, 26, 0.3);
+}
+
+.btn-custom-primary:hover {
+  background: linear-gradient(45deg, var(--accent-color), var(--primary-color));
+  color: var(--text-light);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 26, 26, 0.4);
+}
+
+.nav-link {
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.nav-link:hover:not(.active) {
+  background: rgba(255, 26, 26, 0.1);
+  border-color: rgba(255, 26, 26, 0.2);
+}
+
+.nav-pills .nav-link.active {
+  background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+  box-shadow: 0 4px 15px rgba(255, 26, 26, 0.3);
+}
+
+.card-header {
+  border-bottom: 2px solid var(--accent-color);
+}
+
+.table {
+  color: var(--text-light);
+}
+
+.table thead th {
+  border-bottom: 2px solid var(--accent-color);
+  color: var(--accent-color);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.member-card {
+  transform: translateY(0);
+  transition: all 0.3s ease;
+}
+
+.member-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(255, 26, 26, 0.3);
+}
+
+.alert {
+  border: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.alert-success {
+  background: linear-gradient(45deg, #28a745, #20c997);
+  color: white;
+}
+
+.alert-danger {
+  background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+  color: white;
+}
+
+.btn-custom-accent {
+  background-color: var(--accent-color);
+  color: var(--text-light);
+  border: none;
+}
+
+.btn-custom-accent:hover {
+  background-color: #990000;
+  color: var(--text-light);
+}
+
+.card {
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+  background-color: var(--primary-color);
+  color: var(--text-light);
+}
+
+.navbar {
+  background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(0, 102, 204, 0.1);
+}
+
+.event-card {
+  border-left: 4px solid var(--accent-color);
+}
+
+.album-card img {
+  transition: transform 0.3s ease;
+}
+
+.album-card:hover img {
+  transform: scale(1.05);
+}
+
+.member-card {
+  transition: transform 0.2s ease;
+}
+
+.member-card:hover {
+  transform: translateY(-5px);
+}
